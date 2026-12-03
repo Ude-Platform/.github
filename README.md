@@ -18,9 +18,9 @@ Trade in Malawi runs on trust, and finding it takes time. We do the checking and
 
 | | Stage |
 |---|---|
-| <img src="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/icons/here.svg" width="22" alt="We are here"> | **Manual pilot (we are here):** meeting businesses in person, testing verification and introductions |
-| <img src="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/icons/next.svg" width="22" alt="Next"> | **Digital platform (next):** simple tools for discovery, verification and introductions |
-| <img src="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/icons/later.svg" width="22" alt="Later"> | **Scaled network (later):** a nationwide network of verified Malawian businesses |
+| <img src="https://raw.githubusercontent.com/YOUR-ORG/.github/profile/icons/here.svg" width="22" alt="We are here"> | **Manual pilot (we are here):** meeting businesses in person, testing verification and introductions |
+| <img src="https://raw.githubusercontent.com/YOUR-ORG/.github/profile/icons/next.svg" width="22" alt="Next"> | **Digital platform (next):** simple tools for discovery, verification and introductions |
+| <img src="https://raw.githubusercontent.com/YOUR-ORG/.github/profile/icons/later.svg" width="22" alt="Later"> | **Scaled network (later):** a nationwide network of verified Malawian businesses |
 
 ## What happens in this workspace
 
@@ -32,10 +32,10 @@ Trade in Malawi runs on trust, and finding it takes time. We do the checking and
 
 Every business on Udé is checked before it is introduced:
 
-<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/icons/check.svg" width="20" alt=""> Business registration or trading licence seen<br>
-<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/icons/check.svg" width="20" alt=""> Location and phone number confirmed<br>
-<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/icons/check.svg" width="20" alt=""> Visit or video call with the owner<br>
-<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/icons/check.svg" width="20" alt=""> References from past trade partners
+<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/profile/icons/check.svg" width="20" alt=""> Business registration or trading licence seen<br>
+<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/profile/icons/check.svg" width="20" alt=""> Location and phone number confirmed<br>
+<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/profile/icons/check.svg" width="20" alt=""> Visit or video call with the owner<br>
+<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/profile/icons/check.svg" width="20" alt=""> References from past trade partners
 
 ## Are you a business?
 
